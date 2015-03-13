@@ -3,8 +3,8 @@ AKM868 Binding WIKI
 # Introduction
 This binding is for users coming from the proprietary homeautomation-system "IP-Symcon". If you have bought some hardware from them, you can use this binding to enable your AKM868 presence detection system. The following hardware was used to do presence detection with the AKM-868 controller and a OVO868-tracker for your key-ring:
 
-![AKM-Module](/MitchSUEW/openhab/blob/akm868binding/bundles/binding/org.openhab.binding.akm868/AKM868.png) ![LAN-T Module](/MitchSUEW/openhab/akm868binding/bundles/binding/org.openhab.binding.akm868/LAN-T868.png)
-![868xOVO Tracker](/MitchSUEW/openhab/akm868binding/bundles/binding/org.openhab.binding.akm868/Tracker-868xOVO.png)
+![AKM-Module](/MitchSUEW/openhab/blob/akm868binding/bundles/binding/org.openhab.binding.akm868/AKM868.png) ![LAN-T Module](/MitchSUEW/openhab/blob/akm868binding/bundles/binding/org.openhab.binding.akm868/LAN-T868.png)
+![868xOVO Tracker](/MitchSUEW/blob/openhab/akm868binding/bundles/binding/org.openhab.binding.akm868/Tracker-868xOVO.png)
 
 For installation of the binding, please see Wiki page [[Bindings]].
 
