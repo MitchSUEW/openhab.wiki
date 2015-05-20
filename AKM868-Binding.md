@@ -56,6 +56,7 @@ This item would turn the Switch to **ON** every time the key was pressed for a l
 
 Example rules:
 
+```
     rule "Turn off WIFI if not at Home"
     
     when 
@@ -65,6 +66,7 @@ then {
 sendCommand(Power_Upstairs_Wifi, OFF)
     }
     end
+```
 
 # Limitations
 - At the moment you have to have a LANT-868 Adapter. The USB868-Adapter doesn't work.
